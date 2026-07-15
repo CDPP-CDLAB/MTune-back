@@ -28,6 +28,7 @@ dist/
 *.sqlite
 *.sqlite3
 uploads/
+_audio/
 
 # Logs
 logs/
